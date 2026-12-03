@@ -48,7 +48,7 @@ citation: Mantas, Ioannis; Contestabile, Alessandro; Skara, Vasiliki; Loiseau, C
   Rubino, Eleonora; Santos, Ines A.; Cramb, Kaitlyn M. L.; Filograna, Roberta; Wade-Martins,
   Richard; Magill, Peter J.; Meletis, Konstantinos (2026) Anxa1+ dopamine neuron vulnerability
   defines prodromal Parkinson's disease-like bradykinesia and procedural motor learning
-  impairment (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001828/draft
+  impairment (Version 0.261203.1528) [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.001828/0.261203.1528
 contributor:
 - affiliation:
   - identifier: https://ror.org/056d84691
@@ -206,6 +206,7 @@ contributor:
   - dcite:DataCurator
   schemaKey: Person
 dateCreated: '2026-04-30T17:52:36.500499+00:00'
+datePublished: '2026-12-03T15:28:46.402746+00:00'
 description: "This dataset holds behavioral video and fiber photometry recordings
   from a study of Anxa1-expressing dopamine neurons of the substantia nigra in mouse
   models of early Parkinson's disease, collected by the Meletis lab at Karolinska
@@ -239,6 +240,7 @@ description: "This dataset holds behavioral video and fiber photometry recording
   model used 42 clusters; the 37 motifs reported in the paper come from a merging
   step that is not part of the dataset. Positions and distances are in pixels unless
   stated otherwise."
+doi: 10.48324/dandi.001828/0.261203.1528
 ethicsApproval:
 - identifier: N166/15
   schemaKey: EthicsApproval
@@ -246,7 +248,7 @@ ethicsApproval:
   schemaKey: EthicsApproval
 - identifier: 21392-2021
   schemaKey: EthicsApproval
-id: DANDI:001828/draft
+id: DANDI:001828/0.261203.1528
 identifier: DANDI:001828
 keywords:
 - dopamine neurons
@@ -263,9 +265,21 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/001828/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/001828/0.261203.1528/assets.yaml
 name: Anxa1+ dopamine neuron vulnerability defines prodromal Parkinson's disease-like
   bradykinesia and procedural motor learning impairment
+publishedBy:
+  endDate: '2026-12-03T15:28:46.402746+00:00'
+  id: urn:uuid:b8e977fa-32e3-4629-bd0a-e263d550b1d6
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-03T15:28:46.402746+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:b7734c06-5a5f-4f1f-b701-89f7129f347b
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource:
 - identifier: doi:10.1101/2024.12.22.629963
   name: Anxa1+ dopamine neuron vulnerability defines prodromal Parkinson’s disease
@@ -282,9 +296,38 @@ relatedResource:
   resourceType: dcite:Software
   schemaKey: Resource
   url: https://github.com/catalystneuro/meletis-lab-to-nwb
+releaseNotes: "All NWB files in this version were converted again with NeuroConv 0.10.2
+  and PyNWB 4.2 (NWB 2.11).\n\nReach annotations. The reach attempts of the forelimb
+  reaching and water consumption sessions are\nnow in a core NWB EventsTable in processing/behavior/reaching_events,
+  with one row per attempt and a\nMeaningsTable describing each outcome. The previous
+  version stored them in an ndx-events\nAnnotatedEventsTable with one row per event
+  type. The ndx-events extension is no longer used.\n\nSession metadata. Each file
+  now carries the group of its session in general/session_metadata, and,\nwhere the
+  protocol has them, the cohort, the training or test day and the light condition,
+  with the\nvalues used in the source session tables. These fields were not in the
+  previous version.\n\nSubject genotype and strain. Genotypes now use one spelling
+  in all protocols (WT, Anxa1-Flp,\nDAT-Cre, DAT-Cre/Tfam, Anxa1-Flp/DAT-Cre), where
+  the previous version mixed spellings such as\nAnxa1-flp and Dat_cre. Twelve mice
+  whose genotype differed between the source session tables were\nconfirmed by the
+  lab in December 2026, and every subject now has the same genotype in all of its\n
+  files. Wild-type subjects carry the strain C57BL/6NCrl linked to RRID:IMSR_CRL:027;
+  the previous\nversion recorded C57BL/6N without a term. Two mice with no recorded
+  date of birth carry the age\nrange reported in the paper.\n\nOntology annotation.
+  Species, institution, experimenters, mouse strain, brain regions and\npose-estimation
+  keypoints are now linked to terms in NCBI Taxonomy, ROR, ORCID, UBERON, the Allen\n
+  Mouse Brain Atlas and RRID through the NWB external resources table. The categorical
+  columns of the\nevent tables and of the optogenetic epochs carry their meanings
+  and HED annotations. None of this\nwas in the previous version.\n\nBehavioral motifs.
+  The open field files now also hold the VAME motif bouts as ethogram objects\n(ndx-ethogram)
+  next to the per-frame labels and latent vectors, which were already present.\n\n
+  Content. This version adds 11 sessions and removes 2 files that held several sessions
+  of one subject\nunder a single name. Every session now has its own file, named after
+  its recording.\n\nDandiset description. The description now states what the dataset
+  contains, the protocols, the\ncohort names and how the sessions are organized, in
+  place of the paper's abstract."
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
-url: https://dandiarchive.org/dandiset/001828/draft
-version: draft
+url: https://dandiarchive.org/dandiset/001828/0.261203.1528
+version: 0.261203.1528
 wasGeneratedBy: []
